@@ -1,11 +1,13 @@
 #pragma once
 
 #include<array>
-namespace Card_Config
+
+namespace Config_Card
 {
 	//カードの設定
+
 	constexpr int ACE_RANK = 1;
-	constexpr int JACL_RANK = 11;
+	constexpr int JACK_RANK = 11;
 	constexpr int QUEEN_RANK = 12;
 	constexpr int KING_RANK = 13;
 
@@ -18,20 +20,26 @@ namespace Card_Config
 	constexpr int FACE_CARD_POINT = 10;
 
 	//山札の設定
-	constexpr int SUIT_CONUT = 4;
+	constexpr int SUIT_COUNT = 4;
 	constexpr int CARD_COUNT_PER_SUIT = 13;
+	constexpr int DECK_SIZE = SUIT_COUNT * CARD_COUNT_PER_SUIT;
 
-	constexpr int DECK_SIZE = SUIT_CONUT * CARD_COUNT_PER_SUIT;
 	//マークの名前
-	inline constexpr std::array<const char*, SUIT_CONUT>SUIT_NAME = {
+	inline constexpr std::array<const char*, SUIT_COUNT>
+		SUIT_NAME =
+	{
 		"ハート","ダイヤ","クラブ","スペード"
 	};
-	//ゲームの設定
-	constexpr int INITTAL_HARD_COUNT = 2;
+
+	//ゲーム設定
+	constexpr int INITTAL_HAND_COUNT = 2;
 	constexpr int BLACKJACK_POINT = 21;
-	//ディーラーのカードを弾く条件数値
+
+	//ディーラーのカードを引く条件数値
 	constexpr int DEALER_DRAW_LIMIT = 16;
+
 	//プレイヤーの入力
 	constexpr int CHOICE_HIT = 1;
 	constexpr int CHOICE_STAND = 0;
-	};
+
+}

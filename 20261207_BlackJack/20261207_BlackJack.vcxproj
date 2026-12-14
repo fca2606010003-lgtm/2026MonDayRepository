@@ -151,7 +151,7 @@
     <ClCompile Include="Card.cpp" />
     <ClCompile Include="Deck.cpp" />
     <ClCompile Include="Delaer.cpp" />
-    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="Game_Card.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="Player_Card.cpp" />
   </ItemGroup>
